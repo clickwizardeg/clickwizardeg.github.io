@@ -1,46 +1,58 @@
 {
-const AR={cl0:"براندات بنشتغل معاها",cl0p:"مستشفيات وأكل وعربيات وأكتر، في مصر والخليج.",cta0:"جاهز تكبر أونلاين؟",cta0p:"احكيلنا عن شغلك وخد تقييم مجاني لموقعك.",more1:"كل الخدمات",n0:"الرئيسية",n1:"خدماتنا",n2:"طريقة شغلنا",n3:"أعمالنا",n4:"تواصل معنا",cta:"احصل على تقييم مجاني",
-h1:"خلّي جوجل يرتّبك والذكاء الاصطناعي يرشّحك.",hp:"كليك ويزارد بتكبّر شغلك أونلاين: سيو لجوجل ولمحركات البحث بالذكاء الاصطناعي، مواقع بتبيع، سوشيال ميديا، إعلانات وهوية بصرية. كل شغل بيعمله متخصصين وبيتراجع ويتوافق عليه قبل ما يتنشر.",h2b:"شوف خدماتنا",
-q:"أفضل وكالة قريبة مني",ai:"إجابة الذكاء الاصطناعي · بتذكر موقعك",
-s0:"أربع خدمات، وخطة نمو واحدة.",s0p:"اختار خدمة، أو سيبنا نشغّل الأربعة مع بعض عشان البحث والموقع والإعلانات والبراند يشتغلوا كفريق واحد.",
-s1:"SEO و AEO و GEO",s1p:"تظهر أول في جوجل، ويتذكر اسمك في ChatGPT و Perplexity و Gemini و AI Overviews.",s1a:"بحث الكلمات وخطة المحتوى",s1b:"مقالات وأسئلة شائعة و Schema",s1c:"سيو تقني وباك لينكات",
-s2:"مواقع ومتاجر",s2p:"مواقع WordPress و WooCommerce ومواقع مخصصة سريعة ومعمولة عشان تحوّل الزيارة لبيع.",s2a:"صفحات هبوط وفورمز حجز",s2b:"السرعة و Core Web Vitals",s2c:"عربي وإنجليزي ودعم RTL",
-s3:"سوشيال ميديا وإعلانات",s3p:"خطط محتوى، إدارة صفحات، وحملات ممولة على ميتا وجوجل.",s3a:"بوستات وريلز وستوريز",s3b:"إعلانات ميتا وجوجل",s3c:"تقارير أداء شهرية",
-s4:"هوية بصرية ومحتوى",s4p:"لوجوهات وعائلات براند وكتابة محتوى تخلّي اسمك سهل يتفتكر وسهل يتذكر.",s4a:"لوجو وهوية بصرية",s4b:"براند أم وبراندات فرعية",s4c:"كتابة محتوى المواقع والحملات",
-t0:"فريق كامل على كل مشروع، وموافقة بشرية في الآخر.",t0p:"باحثين وكتّاب ومتخصصين سيو تقني ومطورين وخبراء سرعة بيقسّموا الشغل ويراجعوا بعض، وبعدها مدير المشروع بيوافق على كل حاجة قبل النشر.",
-t1:"تحليل وخطة",t1p:"بندرس موقعك ومنافسينك والأسئلة اللي الناس بتسألها لجوجل وللذكاء الاصطناعي عنك.",t2:"تنفيذ",t2p:"المحتوى والصفحات والكود والحملات بيعملها المتخصص المناسب لكل مهمة.",t3:"مراجعة داخلية",t3p:"كل مقال بيتراجع سيو، وكل كود بيتراجع سرعة وأمان.",t4:"توافق، وإحنا ننشر",t4p:"مفيش حاجة بتنزل غير لما توافق. بعدها بننشر ونطلب الأرشفة ونتابع النتايج.",
-w0:"شغلنا الحالي",w0p:"مشاريع شغالة في المحاماة والتجارة الإلكترونية والسياحة، بالعربي والإنجليزي.",
-w1k:"مكتب محاماة · دبي",w1:"مكتبة كاملة لقوانين الإمارات",w1p:"بنبني أرشيف قانوني بالإنجليزي وصفحات خدمات أقوى عشان المكتب يظهر في كل قانون العملاء بيدوروا عليه.",
-w2k:"متجر مشدات · الكويت",w2:"مبيعات أكتر من الموقع",w2p:"بنعيد كتابة صفحات المنتجات والأقسام بالعربي والإنجليزي ونصلّح اللي بيوقف العميل قبل الشراء.",
-w3k:"حجز رحلات نيلية · مصر",w3:"صفحات بواخر يقدر الذكاء الاصطناعي يقتبسها",w3p:"صفحات بواخر وأسئلة شائعة وأدلة سفر للسياح المتحدثين بالإنجليزي، مكتوبة عشان تتذكر في البحث بالذكاء الاصطناعي.",
-w4k:"مجموعة سياحية · مصر",w4:"عائلة براند واحدة لتلات شركات",w4p:"براند أم واتنين براندات أخوات بنظام لوجو واحد، مع بوستات سوشيال وبانرات للمواقع.",
-tg1:"محتوى",tg2:"هوية بصرية",tg3:"سوشيال ميديا",
-c0:"احصل على تقييم مجاني لموقعك",c0p:"احكيلنا عن شغلك، وهنرجعلك باللي موقف موقعك في جوجل والبحث بالذكاء الاصطناعي، وأول تلات حاجات هنصلّحها.",loc:"القاهرة، مصر",wa:"واتساب",wa2:"واتساب",
-f1:"اسمك",f2:"الإيميل أو الواتساب",f3:"موقعك (لو عندك)",f4:"محتاج إيه؟",f5:"رسالتك",f6:"اطلب التقييم المجاني",
-o1:"SEO و AEO و GEO",o2:"موقع أو متجر إلكتروني",o3:"سوشيال ميديا وإعلانات",o4:"هوية بصرية ومحتوى",o5:"كل ده",
-fok:"شكرًا! النسخة دي لسه مش متوصلة بالإيميل، فمفيش حاجة اتبعتت. لما الموقع ينزل رسمي الفورم هيوصل للفريق.",cp:"© 2026 كليك ويزارد. كل الحقوق محفوظة.",fd:"وكالة تسويق رقمي في القاهرة: سيو لجوجل والبحث بالذكاء الاصطناعي، مواقع، سوشيال ميديا، إعلانات وهوية بصرية.",fh1:"الوكالة",fh2:"تواصل معنا",fh3:"واتساب",fm:"صُنع في القاهرة"};
+const EN={"k1": "We design, we rank, we deliver results.", "k2": "Get ranked by Google and recommended by AI. SEO, AEO and GEO with a clear plan and monthly reports.", "s_2": "Get a free audit", "k3": "SEO services", "k4": "Websites and stores built to sell.", "k5": "WordPress, WooCommerce and custom sites, fast on mobile, in Arabic and English.", "k6": "Website design", "k7": "Social media and ads that bring customers.", "k8": "Monthly content and paid campaigns on Meta, Google and TikTok, aimed at people who will buy.", "k9": "Social and ads", "s_10": "About us", "k10": "A digital marketing agency with a full team and a human sign-off on everything.", "k11": "Click Wizard is a Cairo agency helping businesses in Egypt and the Gulf rank on Google, get named in AI answers, and sell more from their site and social accounts. Researchers, writers, developers and ad specialists split the work and review each other, and nothing goes live without your approval.", "s_13": "Read more", "s_14": "Search engine optimisation (SEO)", "s_15": "We lift your site on Google for the words your customers really search.", "s_16": "Details", "s_17": "AI search visibility (AEO & GEO)", "s_18": "We get ChatGPT, Gemini, Perplexity and AI Overviews to name you and quote your site.", "s_19": "Websites and online stores", "s_20": "WordPress, WooCommerce and custom sites, fast and built to sell.", "s_21": "Social media management", "s_22": "Monthly content plans, designs and reels, and community replies on every platform.", "s_23": "Paid advertising", "s_24": "Campaigns on Meta, Google and TikTok aimed at people who will buy, not just watch.", "s_25": "Branding and content", "s_26": "Logos, brand families and copy that make you easy to remember and easy to quote.", "s_27": "More services", "s_28": "Our services", "k12": "Everything you need to grow online.", "k13": "Fagas shapewear store · Kuwait", "k14": "More sales from the website", "k15": "Rewriting product and category pages in Arabic and English and fixing what stops shoppers from checking out.", "k16": "Law firm · Dubai", "k17": "A complete library of UAE laws", "k18": "An English legal archive and stronger service pages so the firm is found for every law clients search for.", "k19": "Nile cruise booking · Egypt", "k20": "Cruise pages AI can quote", "k21": "Ship pages, FAQs and travel guides for English-speaking travellers, written to be cited by AI search.", "s_39": "Our work", "k22": "Projects we are working on now.", "s_41": "All work", "s_42": "Our clients", "s_43": "Brands that trust us.", "s_44": "Hospitals, food, cars, engineering, fashion and more, in Egypt and the Gulf.", "k23": "Your approval before anything goes live", "k24": "Every article, design and line of code is reviewed in the team, then sent to you to approve.", "k25": "Ready for AI search", "k26": "We write content to rank on Google and get named in ChatGPT and Gemini at the same time.", "k27": "Arabic and English from day one", "k28": "Sites and content in both languages, made right for customers in Egypt, the Gulf and beyond.", "s_51": "Why Click Wizard?", "s_52": "Blog", "s_53": "Latest articles.", "s_54": "What is GEO, and how do you get ChatGPT to name your business?", "s_55": "People now ask AI before they search Google. GEO is preparing your site so it gets named in the answer.", "s_56": "6 reasons visitors leave your store without buying", "s_57": "Plenty of visits but few sales? The problem is usually small details inside the store itself.", "s_58": "SEO or paid ads: which should you start with?", "s_59": "Ads bring results today; SEO brings results that last. The best answer is usually both, in different shares.", "s_60": "More articles", "s_61": "Ready to grow online?", "s_62": "Tell us about your business and get a free audit of your site and accounts.", "s_63": "WhatsApp", "s_64": "Click Wizard | Digital marketing agency", "s_65": "Home", "s_66": "Services", "s_67": "Contact us", "s_68": "Request a service", "s_69": "A digital marketing agency in Cairo: SEO for Google and AI search, websites and stores, social media, ads and branding.", "s_70": "Quick links", "s_71": "Cairo, Egypt", "s_72": "© 2026 Click Wizard. All rights reserved.", "s_73": "Made in Cairo", "k29": "About us", "k30": "Click Wizard is a digital marketing agency in Cairo working with businesses in Egypt, Kuwait, the UAE and Saudi Arabia. Our aim is simple: that your customers find you when they search, on Google, in AI answers or on social media, and that your site turns that visit into a customer.", "k31": "We combine a team of specialists with AI tools: every task goes to the right specialist, gets reviewed inside the team, then reaches you for approval before it is published.", "s_77": "Our mission", "k32": "Help businesses grow online with clear plans and measurable results, without the fluff.", "s_79": "Our vision", "k33": "That every client of ours becomes the name Google and AI recommend in its field.", "s_81": "How we work", "k34": "Audit and plan", "k35": "We study your site, your competitors and what people ask about you.", "k36": "Build", "k37": "Content, pages, code and campaigns are made by the right specialist for each job.", "k38": "Internal review", "k39": "Every article is checked for SEO, every line of code for speed and safety.", "k40": "You approve, we publish", "k41": "Nothing goes live until you say yes. Then we publish and track the results.", "k42": "Your approval before anything goes live", "k43": "Every article, design and line of code is reviewed in the team, then sent to you to approve.", "k44": "Ready for AI search", "k45": "We write content to rank on Google and get named in ChatGPT and Gemini at the same time.", "k46": "Arabic and English from day one", "k47": "Sites and content in both languages, made right for customers in Egypt, the Gulf and beyond.", "s_96": "About us | Click Wizard", "s_97": "Keyword research and content plans", "s_98": "Technical SEO and site speed", "s_99": "Backlinks", "s_100": "Direct answers and FAQs", "s_101": "Schema and structured data", "s_102": "Brand mentions on trusted sources", "s_103": "Landing pages and booking forms", "s_104": "Arabic and English, RTL ready", "s_105": "Care and updates", "s_106": "Monthly content calendar", "s_107": "Posts, reels and stories", "s_108": "Comments and DMs", "s_109": "Meta, Google and TikTok ads", "s_110": "Conversion tracking and pixels", "s_111": "Monthly performance reports", "s_112": "Logo and visual identity", "s_113": "Parent and sister brands", "s_114": "Website and campaign copy", "k48": "Our services", "k49": "Six services that work together as one growth plan: search, site, social, ads and brand.", "k50": "Your approval before anything goes live", "k51": "Every article, design and line of code is reviewed in the team, then sent to you to approve.", "k52": "Ready for AI search", "k53": "We write content to rank on Google and get named in ChatGPT and Gemini at the same time.", "k54": "Arabic and English from day one", "k55": "Sites and content in both languages, made right for customers in Egypt, the Gulf and beyond.", "s_123": "Services | Click Wizard", "k56": "Fagas shapewear store · Kuwait", "k57": "More sales from the website", "k58": "Rewriting product and category pages in Arabic and English and fixing what stops shoppers from checking out.", "k59": "Law firm · Dubai", "k60": "A complete library of UAE laws", "k61": "An English legal archive and stronger service pages so the firm is found for every law clients search for.", "k62": "Nile cruise booking · Egypt", "k63": "Cruise pages AI can quote", "k64": "Ship pages, FAQs and travel guides for English-speaking travellers, written to be cited by AI search.", "k65": "Travel group · Egypt", "k66": "One brand family, three companies", "k67": "A parent brand and two sister brands sharing one logo system, with social posts and website banners.", "k68": "Our work", "k69": "Live projects in e-commerce, law and travel, in Arabic and English.", "s_138": "Our work | Click Wizard", "k70": "Blog", "k71": "Practical tips on SEO, AI search visibility, online stores and ads.", "s_141": "Blog | Click Wizard", "k72": "What is GEO?", "k73": "GEO stands for Generative Engine Optimization: shaping your site so AI engines such as ChatGPT, Gemini, Perplexity and AI Overviews understand it, quote it and name you as a source. Classic SEO wins you a rank in the results; GEO wins you a mention inside the answer itself.", "k74": "Where to start", "k75": "Open every page with a direct 40 to 60 word answer to its main question.", "k76": "Write headings as the real questions people type.", "k77": "Include exact, checked facts: prices, dates, places, steps.", "k78": "Spell your brand name the same way everywhere, with your city and what you do.", "k79": "Add FAQs and schema so engines can read the page easily.", "k80": "The short version: the page that answers clearly, with facts it can trust, is the one AI picks and quotes.", "s_151": "Click Wizard team", "s_152": "December 2026", "s_153": "What is GEO, and how do you get ChatGPT to name your business? | Click Wizard", "k81": "If your store gets visits but nobody buys, ads are not always the problem. These are the six causes we find most often when we review WooCommerce stores:", "k82": "Shipping costs only show up at the last step.", "k83": "No WhatsApp button for the shopper who wants to ask first.", "k84": "Payment methods are not shown on the product page.", "k85": "The size guide is missing or unclear.", "k86": "The site is slow on mobile.", "k87": "Product descriptions are short and leave questions unanswered.", "k88": "Each of these can be fixed in days, and the effect on conversion shows quickly. Start with the easy ones: shipping, WhatsApp and payment methods.", "s_162": "6 reasons visitors leave your store without buying | Click Wizard", "k89": "Paid ads", "k90": "Fast: you can get visits and messages from day one, test offers and measure results. But when you stop spending, the visits stop.", "k91": "SEO", "k92": "Slower to start, but every page that ranks keeps bringing visits without paying per click, and with more trust from customers.", "k93": "Our advice", "k94": "New and need sales fast: more ads, with basic SEO from day one.", "k95": "Already have a working site: grow SEO gradually and lean less on ads.", "k96": "Either way: link the two, and turn winning ad keywords into SEO pages.", "s_171": "SEO or paid ads: which should you start with? | Click Wizard", "k97": "Contact us", "k98": "Tell us about your business and we will come back with a free audit: what is holding you back on Google, AI search and social, and the first three things we would do.", "s_174": "Full name", "s_175": "Mobile or WhatsApp", "s_176": "Email", "s_177": "Service", "s_178": "Your message", "s_179": "Send on WhatsApp", "s_180": "When you press it, WhatsApp opens with a ready message holding your details, and you send it.", "s_181": "Contact us | Click Wizard"};
+const root=document.documentElement;
 const els=[...document.querySelectorAll('[data-t]')];
-const EN={};els.forEach(e=>{EN[e.dataset.t]=e.textContent});
-const btn=document.getElementById('lang');
-const nv=document.querySelector('.nav'),mb=document.getElementById('menu');
-mb.addEventListener('click',()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
-function setLang(l){
-const ar=l==='ar';const root=document.documentElement;
-root.lang=ar?'ar':'en';root.dir=ar?'rtl':'ltr';
-els.forEach(e=>{const v=(ar?AR:EN)[e.dataset.t];if(v)e.textContent=v});
-btn.textContent=ar?'English':'عربي';
-btn.setAttribute('aria-label',ar?'Switch to English':'التبديل للعربية');
-try{localStorage.setItem('cw-lang',l)}catch(_){}
+const AR={};els.forEach(e=>{AR[e.dataset.t]=e.textContent});
+const lb=document.getElementById('lang');
+function setLang(l,save){
+  const en=l==='en';
+  root.lang=en?'en':'ar';root.dir=en?'ltr':'rtl';
+  els.forEach(e=>{const v=(en?EN:AR)[e.dataset.t];if(v!=null)e.textContent=v});
+  lb.textContent=en?'ع':'EN';
+  lb.setAttribute('aria-label',en?'العربية':'English');
+  if(save){try{localStorage.setItem('cw-lang',l)}catch(_){}}
 }
-btn.addEventListener('click',()=>setLang(document.documentElement.lang==='ar'?'en':'ar'));
-let saved='en';try{saved=localStorage.getItem('cw-lang')||'en'}catch(_){}
-if(saved==='ar')setLang('ar');
-const fm=document.getElementById('f');if(fm)fm.addEventListener('submit',e=>{
-e.preventDefault();
-const f=e.target,ok=document.getElementById('ok');
-const need=[f.nm,f.em].filter(i=>!i.value.trim());
-need.forEach(i=>i.setAttribute('aria-invalid','true'));
-if(need.length){need[0].focus();return}
-ok.style.display='block';
-});
+lb.addEventListener('click',()=>setLang(root.lang==='en'?'ar':'en',true));
+if(root.lang==='en')setLang('en',false);
+
+const nav=document.querySelector('.nav'),mb=document.getElementById('menu');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+document.querySelectorAll('.ddb').forEach(b=>b.addEventListener('click',()=>{const d=b.parentElement;const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+const track=document.getElementById('track');
+if(track){
+  const slides=[...track.children],dots=[...document.querySelectorAll('.dot')];
+  let cur=0,timer=null;
+  const go=i=>{cur=(i+slides.length)%slides.length;track.scrollTo({left:slides[cur].offsetLeft-slides[0].offsetLeft,behavior:'smooth'});mark()};
+  const mark=()=>dots.forEach((d,j)=>d.setAttribute('aria-current',j===cur));
+  const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting&&en.intersectionRatio>0.6){cur=slides.indexOf(en.target);mark()}})},{root:track,threshold:[0.6]});
+  slides.forEach(s=>io.observe(s));
+  dots.forEach((d,j)=>d.addEventListener('click',()=>{go(j);restart()}));
+  document.getElementById('next').addEventListener('click',()=>{go(cur+1);restart()});
+  document.getElementById('prev').addEventListener('click',()=>{go(cur-1);restart()});
+  track.addEventListener('keydown',e=>{const fwd=root.dir==='rtl'?'ArrowLeft':'ArrowRight',back=root.dir==='rtl'?'ArrowRight':'ArrowLeft';if(e.key===fwd){go(cur+1);restart()}if(e.key===back){go(cur-1);restart()}});
+  track.tabIndex=0;
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function restart(){clearInterval(timer);if(!still)timer=setInterval(()=>{if(!document.hidden)go(cur+1)},6500)}
+  const hero=document.querySelector('.hero');
+  hero.addEventListener('mouseenter',()=>clearInterval(timer));
+  hero.addEventListener('mouseleave',restart);
+  hero.addEventListener('focusin',()=>clearInterval(timer));
+  mark();restart();
+}
+
+const f=document.getElementById('f');
+if(f){f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const need=[f.nm,f.ph].filter(i=>!i.value.trim());
+  [f.nm,f.ph].forEach(i=>i.removeAttribute('aria-invalid'));
+  need.forEach(i=>i.setAttribute('aria-invalid','true'));
+  if(need.length){need[0].focus();return}
+  const en=root.lang==='en';
+  const lines=en?['Hello Click Wizard,','Name: '+f.nm.value,'Phone: '+f.ph.value,'Email: '+(f.em.value||'-'),'Service: '+f.sv.value,'Message: '+(f.ms.value||'-')]
+                :['أهلًا كليك ويزارد،','الاسم: '+f.nm.value,'الموبايل: '+f.ph.value,'الإيميل: '+(f.em.value||'-'),'الخدمة: '+f.sv.value,'الرسالة: '+(f.ms.value||'-')];
+  const url='https://wa.me/201007320607?text='+encodeURIComponent(lines.join('\n'));
+  const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+})}
 }
